@@ -1,1 +1,40 @@
-Welcome to the webbutveckling-projekt-3 wiki!
+## 5 Mars, 2019
+### Vad gick bra?
+* Jag skapade en bakgrundsbild i XD och testade den på samma sätt som kompassen (21 Februari del 2, 2019)
+### Vad gick mindre bra och hur löste jag det?
+* Den funkar inte riktigt på hemsidan som jag hade hoppats och jag vet inte säkert vad som är fel, men det går att lösa nästa lektion
+### Vad ska jag göra nästa gång?
+* Samma som nedan + skapa mitt filträd
+
+## 28 Februari, 2019
+### Vad gick bra?
+* Jag skapade en skiss som jag kan utgå ifrån.
+* Min skiss är mer förklarande än i mina tidigare projekt eftersom det var något jag behövde arbeta på
+* Skissen är både till mobile och desktop
+### Vad gick mindre bra och hur löste jag det?
+* Jag skapade inte någon XD-prototyp
+### Vad ska jag göra nästa gång?
+* Skapa en XD-prototyp över hur sidan skulle kunna se ut
+
+
+## 21 Februari del 2, 2019
+### Vad gick bra?
+* Jag testade att skapa ett av mina koncept (kompass-navigationen) så att jag enkelt skulle kunna implementera det i mitt projekt om jag skulle använda det.
+* Det gick snabbt att skapa den, då det endast var en komponent av en sida
+* Jag fick en bättre uppfattning över hur den skulle se ut på en hemsida
+### Vad gick mindre bra och hur löste jag det?
+* Det var lite svårt att positionera alla delar av kompassen och få det att se fint ut. Jag löste det genom att skapa åtta armar som jag roterade individuellt med utgångspunkt i mitten av kompassen
+### Vad ska jag göra nästa gång?
+* Samma som nedan
+
+## 21 Februari, 2019
+### Vad gick bra?
+* Det var väldigt kul att äntligen få börja skissa på nya idéer
+* Jag fick fram många olika idéer som alla kändes "egna"
+### Vad gick mindre bra och hur löste jag det?
+* Väldigt få koncept kändes som att de kunde bli hela sidor, men jag kan ta olika komponenter från olika koncept och sätta ihop för att få **en** sida
+* Jag kunde inte bestämma mig för en slutgiltig skiss
+### Vad ska jag göra nästa gång?
+* Förhoppningsvis skapa en slutgiltig skiss att utgå från när jag börjar utveckla den
+* Skapa en XD-prototyp först om jag känner att det blir nödvändigt
+
