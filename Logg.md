@@ -1,3 +1,13 @@
+## 7 Mars del 2, 2019
+### Vad gick bra?
+* Jag har fortsatt bygga på min startsida
+* Jag har implementerat min navigation på en sidebar till mobilversionen
+### Vad gick mindre bra och hur löste jag det?
+* Jag har fortfarande inte skapat de nya skisserna att utgå ifrån, utan det har fortfarande gjorts utan någon direkt plan
+### Vad ska jag göra nästa gång?
+* Samma som nedan - lägga till navigation
+* Fortsätta därifrån
+
 ## 7 Mars, 2019
 ### Vad gick bra?
 * Jag lyckades skapa DOM-trädet med lite hjälp från tidigare projekt
