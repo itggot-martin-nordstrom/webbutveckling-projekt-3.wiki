@@ -1,3 +1,15 @@
+## 7 Mars, 2019
+### Vad gick bra?
+* Jag lyckades skapa DOM-trädet med lite hjälp från tidigare projekt
+* Jag mindes mer än jag trodde
+* Jag har lyckats jobba förvånansvärt långt på min hemsida, exempelvis lägga in min bakgrund
+### Vad gick mindre bra och hur löste jag det?
+* Det tog ganska lång tid att skapa mitt DOM-träd
+* Bakgrunden som jag tänkte lägga in med effekterna funkade inte riktigt så det har jag hoppat för tillfället
+### Vad ska jag göra nästa gång?
+* Bygga på mina skisser efter det "nya" temat som jag skapade
+* Förhoppningsvis implementera min navigation, åtminstone till mobilversionen
+
 ## 5 Mars, 2019
 ### Vad gick bra?
 * Jag skapade en bakgrundsbild i XD och testade den på samma sätt som kompassen (21 Februari del 2, 2019)
