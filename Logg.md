@@ -1,3 +1,11 @@
+## 10 Mars, 2019
+### Vad gick bra?
+* Jag startade min XD-prototyp utifrån hur min hemsida ser ut för tillfället. Jag har skapat fler sidor än vad jag har nu, samt testat olika koncept och se om man kan lösa redan befintliga lösningar på något annat sätt.
+### Vad gick mindre bra och hur löste jag det?
+* Det var lite svårt att komma igång för jag hade redan kommit så långt på min hemsida att det tog tid att få in alla komponenter som de såg ut på sidan. Lyckligtvis hade jag inspektorn där jag enkelt kunde hitta alla avstånd och föra in dem i prototypen.
+### Vad ska jag göra nästa gång?
+* Fortsätta bygga på prototypen och bestämma en slutgiltig version av alla sidor i prototypen. Därefter är det "bara" att bygga den också. Det ska bli kul!
+
 ## 7 Mars del 2, 2019
 ### Vad gick bra?
 * Jag har fortsatt bygga på min startsida
