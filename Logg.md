@@ -1,3 +1,12 @@
+## 14 Mars, 2019
+### Vad gick bra?
+* Jag lade till distans-variabler så att jag enkelt skulle kunna få konsekventa distanser på min sida. För tillfället är det bara för mobil men det ska utvecklas.
+* Jag började på en sida för ett individuellt objekt (tops) på sidan utifrån en av mina XD-prototyper.
+### Vad gick mindre bra och hur löste jag det?
+* Det var lite svårt att ordna bilderna utifrån hur jag ville ha det i min prototyp, men jag testade mig fram med bredder och höjder för att få det att fungera.
+### Vad ska jag göra nästa gång?
+* Förhoppningsvis färdigställa sidan som jag började på och sedan skapa en likadan för bottoms.
+
 ## 10 Mars, 2019
 ### Vad gick bra?
 * Jag startade min XD-prototyp utifrån hur min hemsida ser ut för tillfället. Jag har skapat fler sidor än vad jag har nu, samt testat olika koncept och se om man kan lösa redan befintliga lösningar på något annat sätt.
