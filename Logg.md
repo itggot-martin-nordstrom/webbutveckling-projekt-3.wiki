@@ -1,3 +1,13 @@
+## 19 Mars, 2019
+### Vad gick bra?
+* yu-gi-oh på japanska för jag är en weeb
+* Jag fortsatte utveckla item-sidan med en notifikation. Den funkar inte till 100% om man 
+* Jag började på en sida för ett individuellt objekt (tops) på sidan utifrån en av mina XD-prototyper.
+### Vad gick mindre bra och hur löste jag det?
+* Det var lite svårt att ordna bilderna utifrån hur jag ville ha det i min prototyp, men jag testade mig fram med bredder och höjder för att få det att fungera.
+### Vad ska jag göra nästa gång?
+* Förhoppningsvis färdigställa sidan som jag började på och sedan skapa en likadan för bottoms.
+
 ## 14 Mars, 2019
 ### Vad gick bra?
 * Jag lade till distans-variabler så att jag enkelt skulle kunna få konsekventa distanser på min sida. För tillfället är det bara för mobil men det ska utvecklas.
