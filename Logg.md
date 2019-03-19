@@ -2,10 +2,13 @@
 ### Vad gick bra?
 * jag spelade yu-gi-oh för jag är en weeb
 * Jag fortsatte utveckla item-sidan med en notifikation. Den funkar inte alltid till 100% om man aktiverar den flera gånger.
+* Jag skapade en drop-down meny m.h.a JS
 * JavaScripten för den sidan kändes intuitiv och jag löste den ganska snabbt med en del googlande.
 ### Vad gick mindre bra och hur löste jag det?
 * Jag är fortfarande inte i närheten av att vara färdig med sidan. 
 * Jag vill göra alla objekt-sidor att utgå ifrån en layout och skapas utifrån en databas.
+* En liten del av JavaScripten fungerade inte, men jag kom på att jag hade gjort en liknande lösning där jag bytte ut innerHTML och jämförde koden med den tidigare lösningen för att hitta problemet.
+* Man kan kanske optimera genom att använda de redan existerande HTML-elementen.
 ### Vad ska jag göra nästa gång?
 * Förhoppningsvis färdigställa sidan som jag började på och sedan skapa en likadan för bottoms.
 * Skapa en layout för objekt-sidor, en databas och implementera den på min sida
