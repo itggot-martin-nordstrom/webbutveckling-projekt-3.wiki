@@ -1,12 +1,14 @@
 ## 19 Mars, 2019
 ### Vad gick bra?
-* yu-gi-oh på japanska för jag är en weeb
-* Jag fortsatte utveckla item-sidan med en notifikation. Den funkar inte till 100% om man 
-* Jag började på en sida för ett individuellt objekt (tops) på sidan utifrån en av mina XD-prototyper.
+* jag spelade yu-gi-oh för jag är en weeb
+* Jag fortsatte utveckla item-sidan med en notifikation. Den funkar inte alltid till 100% om man aktiverar den flera gånger.
+* JavaScripten för den sidan kändes intuitiv och jag löste den ganska snabbt med en del googlande.
 ### Vad gick mindre bra och hur löste jag det?
-* Det var lite svårt att ordna bilderna utifrån hur jag ville ha det i min prototyp, men jag testade mig fram med bredder och höjder för att få det att fungera.
+* Jag är fortfarande inte i närheten av att vara färdig med sidan. 
+* Jag vill göra alla objekt-sidor att utgå ifrån en layout och skapas utifrån en databas.
 ### Vad ska jag göra nästa gång?
 * Förhoppningsvis färdigställa sidan som jag började på och sedan skapa en likadan för bottoms.
+* Skapa en layout för objekt-sidor, en databas och implementera den på min sida
 
 ## 14 Mars, 2019
 ### Vad gick bra?
