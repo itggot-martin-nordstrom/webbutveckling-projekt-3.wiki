@@ -4,7 +4,7 @@
 ### Vad gick mindre bra och hur löste jag det?
 * Jag jobbade inte så långt som jag hade önskat att jag hade kommit senaste gången jag jobbade med projektet.
 ### Vad ska jag göra nästa gång?
-* Samma som tidigare
+* Samma som tidigare (19 mars)
 
 ## 19 Mars, 2019
 ### Vad gick bra?
