@@ -1,3 +1,13 @@
+## 27 Mars, 2019
+### Vad gick bra?
+* Jag fyllde ut min bottoms-sida med standardtext
+* Jag lade till en item-sida för bottoms
+* Jag arbetade om min sidebar från mobile till desktop
+### Vad gick mindre bra och hur löste jag det?
+* Det tog ett tag att rotera tillbaka och fixa min sidebar till desktop just för att jag byggde den för så länge sedan. Jag märkte snabbt att det viktigaste var att neutralisera min CSS för mobil så att jag hade en blank kanvas att arbeta med.
+### Vad ska jag göra nästa gång?
+* Jag har fortfarande inte lagt in bilder på min sida, eller en sida för ens kundvagn. Det är prio nummer 1 fortsättningsvis. 
+
 ## 21 Mars, 2019
 ### Vad gick bra?
 * Jag byggde om delar av min item-sida genom att byta ut en :hover-effekt mot radioknappar.
