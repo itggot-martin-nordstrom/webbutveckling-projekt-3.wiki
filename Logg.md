@@ -3,6 +3,7 @@
 * Jag fyllde ut min bottoms-sida med standardtext
 * Jag lade till en item-sida för bottoms
 * Jag arbetade om min sidebar från mobile till desktop
+* Lade till en "bobber" på startsidan och delade vattnet i två.
 ### Vad gick mindre bra och hur löste jag det?
 * Det tog ett tag att rotera tillbaka och fixa min sidebar till desktop just för att jag byggde den för så länge sedan. Jag märkte snabbt att det viktigaste var att neutralisera min CSS för mobil så att jag hade en blank kanvas att arbeta med.
 ### Vad ska jag göra nästa gång?
