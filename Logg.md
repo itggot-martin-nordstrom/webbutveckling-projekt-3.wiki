@@ -1,3 +1,11 @@
+## 28 Mars, 2019
+### Vad gick bra?
+* Jag rensade men img-mapp på mina versioner av min "bobber" som jag inte behövde.
+### Vad gick mindre bra och hur löste jag det?
+* 
+### Vad ska jag göra nästa gång?
+* 
+
 ## 27 Mars, 2019
 ### Vad gick bra?
 * Jag fyllde ut min bottoms-sida med standardtext
