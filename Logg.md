@@ -1,10 +1,24 @@
+# Utvärdering
+## 28 Mars, 2019
+### Vad är jag extra stolt över?
+* Jag är riktigt stolt över känslan på sidan. Genom att importera fonter som jag själv hade valt; genom att använda bilder som jag själv hade skapat; genom att använda gradienter i färger som jag själv valde har projektet känns som mitt projekt mer än tidigare projekt. Annars har jag alltid utgått från någon annans bilder eller fonter som finns i Visual Studio Code.
+* Jag har kunnat använda mig av en massa små projekt som jag har gjort vid sidan eller parallellt med (istället för) detta projektet. Min sidebar och loggan är några av dem små projekten.
+### Vad var extra svårt för mig i projektet?
+* Jag förväntade mig att jag skulle behöva många olika SCSS-filer, men jag började med färre än vad jag behövde i slutändan. Det blev ett problem när jag inte visste var jag skulle lägga min kod mot slutet just för att jag hade så mycket.
+### Vad skulle jag förbättra om jag fick chansen?
+* Jag använde inte alltid positionering på ett rätt eller optimalt sätt, så gå igenom min CSS och ändra det. 
+* Jag skulle lägga till en databas för alla mina produkter på sidan för att skapa någon typ av back-end. Det hade varit väldigt bra träning inför slutprojektet.
+
+# Logg
 ## 28 Mars, 2019
 ### Vad gick bra?
 * Jag rensade men img-mapp på mina versioner av min "bobber" som jag inte behövde.
+* Jag lade till en cart-sida och stilade den utifrån en av mina skisser. 
+* Jag anpassade bilder och lade till dem på min sida.
 ### Vad gick mindre bra och hur löste jag det?
-* 
+* Jag hade inte så mycket att gå på från min skiss, så det blev en hel del trial and error.
 ### Vad ska jag göra nästa gång?
-* 
+* Detta var sista gången, så börja på nästa projekt.
 
 ## 27 Mars, 2019
 ### Vad gick bra?
